@@ -25,7 +25,11 @@ SECRET_KEY = 'django-insecure-b8!m8sg8%x7ks@p+p11+l91%)od_h3&8$%e2q13(36bp0d^_eq
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ALLOWED_HOSTS = [
+    "youtube-bookmarker-backend.onrender.com",
+    "127.0.0.1",
+    "localhost",
+]
 
 
 # Application definition
